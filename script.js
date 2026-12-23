@@ -7,16 +7,20 @@ const carouselChildrens = [...carousel.children];
 let isDragging = false, startX, startScrollLeft, timeoutId;
 
 // Get the number of cards that can fit in the carousel at once
-let cardPerView = Math.round(carousel.offsetWidth / firtsCardWidth);
+let cardPerView = Math.max(1, Math.min(carouselChildrens.length, Math.round(carousel.offsetWidth / firtsCardWidth)));
 
 // Insert copies of the last few cards to beginning of carousel for infinite scrolling
 carouselChildrens.slice(-cardPerView).reverse().forEach(card => {
-    carousel.insertAdjacentHTML("afterbegin", card.outerHTML);
+    const clone = card.cloneNode(true);
+    clone.setAttribute("aria-hidden", "true");
+    carousel.insertBefore(clone, carousel.firstChild);
 });
 
-// Insert copies of the last few cards to beginning of carousel for infinite scrolling
+// Insert copies of the first few cards to end of carousel for infinite scrolling
 carouselChildrens.slice(0, cardPerView).forEach(card => {
-    carousel.insertAdjacentHTML("beforeend", card.outerHTML);
+    const clone = card.cloneNode(true);
+    clone.setAttribute("aria-hidden", "true");
+    carousel.appendChild(clone);
 });
 
 arrowBtns.forEach(btn => {
