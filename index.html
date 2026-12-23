@@ -3,22 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PPDB 2026/2027 | Pondok Pesantren Darussalam Bermi</title>
+    <title>PPDB 2027/2028 | Pondok Pesantren Darussalam Bermi</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/abcd.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/abcd.png">
-    <meta name="description" content="Penerimaan Peserta Didik Baru (PPDB) Pondok Pesantren Darussalam Bermi Mijen Tahun Ajaran 2026/2027. Jenjang SMP dan SMA. Daftar Sekarang!">
+    <meta name="description" content="Penerimaan Peserta Didik Baru (PPDB) Pondok Pesantren Darussalam Bermi Mijen Tahun Ajaran 2027/2028. Jenjang SD Plus, MTs, SMK, STAI, Madin, Tahfidzul Qur'an, dan TPQ. Daftar Sekarang!">
     <meta property="og:title" content="PPDB 2027/2028 | YDBM">
     <meta property="og:description" content="Pendaftaran santri baru telah dibuka.">
     <meta property="og:image" content="assets/abcd.png">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="icon" href="assets/favicon.ico">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
-  <script src="script.js" defer></script>
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <script src="script.js" defer></script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 </head>
 <body>
 
@@ -35,7 +31,7 @@
                 <a href="#timeline" class=" btn">PPDB</a>
                 <a href="#ppdb-form" class=" btn">Formulir</a>
                 <a href="#kontak" class=" btn">Kontak</a>
-                <a href="#ppdb-form" class=" btn"> <type="button" class="btn btn-secondary">Daftar Sekarang</a>
+                <a href="#ppdb-form" class="btn btn-secondary btn-cta">Daftar Sekarang</a>
             </nav>
             <button id="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
         </div>
@@ -97,7 +93,7 @@
                     <div class="card-item-profil reveal-item delay-400">
                         <img src="assets/logo stai.png" alt="Ikon stai" class="card-icon" width="70" height="70">
                         <h3 class="heading-serif">STAI Sabili Darussalam</h3>
-                        <p>Pendidikan Agama Islam, Akutansi.</p>
+                        <p>Pendidikan Agama Islam, Akuntansi.</p>
                         <a href="https://wa.me/6282134000305" class="btn btn-primary btn-3d" data-target="#ppdb-form">Kontak WA</a>
                     </div>
                 </div>
@@ -125,7 +121,7 @@
                         </div>
                         <div class="tab-content" data-tab-content="tahfizh">
                             <h3 class="heading-serif">Unit Pendidikan</h3>
-                            <p>STAI Sabili Darussalam, SMK Al Mubarok, MTs Darussalam, Madin Salafiyah, SD PLUS, TPQ Abna'ul Qur'any, Mujahadah Manaqib Rosul, Tahfidzul Qur'any, Metode Baca Kitab Kuning, Penurunan Illmu Hikmah, Bina Usaha.</p>
+                            <p>STAI Sabili Darussalam, SMK Al Mubarok, MTs Darussalam, Madin Salafiyah, SD PLUS, TPQ Abna'ul Qur'any, Mujahadah Manaqib Rosul, Tahfidzul Qur'any, Metode Baca Kitab Kuning, Penurunan Ilmu Hikmah, Bina Usaha.</p>
                         </div>
                         <div class="tab-content" data-tab-content="akademik">
                             <h3 class="heading-serif">Jadwal Kegiatan Santri</h3>
@@ -162,7 +158,7 @@
                     <div class="timeline-item reveal-item delay-400">
                         <div class="timeline-dot">3</div>
                         <h4 class="heading-serif">Menyerahkan Data</h4>
-                        <p>Menyerahkan Foto copy Akta, KK, KTP orang tua. melalui Online (tersedia di website), Offline (di serahkan ketika pendaftaran).</p>
+                        <p>Menyerahkan Fotokopi Akta, KK, KTP orang tua melalui Online (tersedia di website) atau Offline (diserahkan ketika pendaftaran).</p>
                     </div>
                     <div class="timeline-item reveal-item delay-600">
                         <div class="timeline-dot">4</div>
@@ -174,93 +170,150 @@
         </section>
 
         <section id="ppdb-form" class="section-padding bg-light">
-            <div class="container reveal-item">
-<h2 class="text-center heading-serif reveal-item">Formulir Pendaftaran Santri Baru</h2>
+            <div class="container">
+                <div class="form-wrapper reveal-item">
+                    <h2 class="heading-serif text-center">Formulir Pendaftaran Santri Baru</h2>
+                    <p class="form-subtitle">
+                        Silakan lengkapi data dengan benar. Isian otomatis tersimpan di browser Anda.
+                    </p>
 
-<h4 class="text-center heading-serif reveal-item">Silahkan lengkapi data dengan benar. Progress Anda akan tersimpan otomatis.</h4>
+                    <div id="draftBanner" class="draft-banner" hidden>
+                        <span>Draft tersimpan otomatis.</span>
+                        <button type="button" id="resetBtn" class="link-btn">Kosongkan Form</button>
+                    </div>
 
-<form id="pendaftaranForm">
-<label class="reveal-item">Nama Lengkap</label>
-<input type="text" name="nama" required />
+                    <form id="pendaftaranForm" novalidate>
+                        <div class="grid">
+                            <div class="field full">
+                                <label for="nama">Nama Lengkap</label>
+                                <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama lengkap calon santri" required>
+                            </div>
 
+                            <div class="field">
+                                <label for="tgl_lahir">Tanggal Lahir</label>
+                                <input id="tgl_lahir" name="tgl_lahir" type="date" autocomplete="bday" required>
+                            </div>
 
-<label class="reveal-item">Tanggal Lahir</label>
-<input type="date" name="tgl_lahir" required />
+                            <div class="field">
+                                <label for="jk">Jenis Kelamin</label>
+                                <select id="jk" name="jk" required>
+                                    <option value="">-- Pilih --</option>
+                                    <option value="Laki-laki">Laki-laki</option>
+                                    <option value="Perempuan">Perempuan</option>
+                                </select>
+                            </div>
 
+                            <div class="field">
+                                <label for="ayah">Nama Orang Tua/Wali</label>
+                                <input id="ayah" name="ayah" type="text" placeholder="Nama ayah, ibu, atau wali" required>
+                            </div>
 
-<label class="reveal-item">Jenis Kelamin</label>
-<select name="jk" required>
-<option value="">-- Pilih --</option>
-<option value="Laki-laki">Laki-laki</option>
-<option value="Perempuan">Perempuan</option>
-</select>
+                            <div class="field">
+                                <label for="pekerjaan">Pekerjaan</label>
+                                <input id="pekerjaan" name="pekerjaan" type="text" placeholder="Pekerjaan orang tua/wali" required>
+                            </div>
 
+                            <div class="field full">
+                                <label for="telp">No WA Orang Tua/Wali</label>
+                                <input id="telp" name="telp" type="tel" autocomplete="tel" placeholder="Contoh: 081234567890" required>
+                            </div>
 
-<label class="reveal-item">Nama Orang Tua/Wali </label>
-<input type="text" name="ayah" required />
+                            <div class="field full">
+                                <label for="alamat">Alamat Lengkap</label>
+                                <textarea id="alamat" name="alamat" rows="3" placeholder="Desa/Kelurahan, RT/RW, Kecamatan, Kabupaten/Kota, Provinsi" required></textarea>
+                            </div>
+                        </div>
 
-<label class="reveal-item">Pekerjaan</label>
-<input type="text" name="pekerjaan" required />
+                        <fieldset class="units">
+                            <legend>Pilihan Unit Pendidikan</legend>
 
+                            <div class="unit-step">
+                                <span class="unit-step-label">1. Wajib</span>
+                                <div class="unit-grid unit-grid-single">
+                                    <label class="unit-card unit-card-locked">
+                                        <input type="checkbox" id="pondokCheck" value="Pondok" checked disabled>
+                                        <span>Pondok</span>
+                                        <span class="unit-card-meta">Rp 1.325.000</span>
+                                    </label>
+                                </div>
+                            </div>
 
-<label class="reveal-item">No WA Orang Tua/Wali</label>
+                            <div class="unit-step">
+                                <span class="unit-step-label">2. Program Pesantren <span class="unit-step-hint">· pilih satu (wajib)</span></span>
+                                <div class="unit-grid unit-grid-3">
+                                    <label class="unit-card">
+                                        <input type="radio" name="program_pesantren" value="madin" required>
+                                        <span>Madin</span>
+                                        <span class="unit-card-meta">Rp 275.000</span>
+                                    </label>
+                                    <label class="unit-card">
+                                        <input type="radio" name="program_pesantren" value="tq" required>
+                                        <span>Tahfidzul Qur'an</span>
+                                        <span class="unit-card-meta">Rp 350.000</span>
+                                    </label>
+                                    <label class="unit-card">
+                                        <input type="radio" name="program_pesantren" value="tpq" required>
+                                        <span>TPQ</span>
+                                        <span class="unit-card-meta">Konfirmasi WA</span>
+                                    </label>
+                                </div>
+                            </div>
 
-<input type="tel" name="telp" required />
+                            <div class="unit-step">
+                                <span class="unit-step-label">3. Sekolah Formal <span class="unit-step-hint">· opsional (tidak wajib)</span></span>
+                                <div class="unit-grid unit-grid-2">
+                                    <label class="unit-card unit-card-inline">
+                                        <input type="radio" name="sekolah_formal" value="" checked>
+                                        <span>Tanpa Sekolah Formal</span>
+                                        <span class="unit-card-meta">Rp 0</span>
+                                    </label>
+                                    <label class="unit-card">
+                                        <input type="radio" name="sekolah_formal" value="sdp">
+                                        <span>SD Plus</span>
+                                        <span class="unit-card-meta">Rp 100.000</span>
+                                    </label>
+                                    <label class="unit-card">
+                                        <input type="radio" name="sekolah_formal" value="mts">
+                                        <span>MTs</span>
+                                        <span class="unit-card-meta">Rp 1.100.000</span>
+                                    </label>
+                                    <label class="unit-card">
+                                        <input type="radio" name="sekolah_formal" value="smk">
+                                        <span>SMK</span>
+                                        <span class="unit-card-meta">Rp 1.200.000</span>
+                                    </label>
+                                    <label class="unit-card">
+                                        <input type="radio" name="sekolah_formal" value="stais">
+                                        <span>STAIS</span>
+                                        <span class="unit-card-meta">Rp 875.000</span>
+                                    </label>
+                                </div>
+                            </div>
 
+                            <div class="form-estimate" id="formEstimate">
+                                <div class="form-estimate-row">
+                                    <span class="form-estimate-label">Estimasi Biaya Awal</span>
+                                    <span class="form-estimate-total" id="formEstimateTotal">Rp 1.325.000</span>
+                                </div>
+                                <div class="form-estimate-sub" id="formEstimateSub">Pondok · pilih program pesantren (sekolah formal tidak wajib)</div>
+                            </div>
+                        </fieldset>
 
-<label class="reveal-item">Alamat Lengkap</label>
-<textarea name="alamat" rows="3" required></textarea>
+                        <div class="form-submit-row">
+                            <label class="consent">
+                                <input type="checkbox" id="persetujuan" name="persetujuan" required>
+                                <span>Saya menyatakan bahwa semua data yang diisikan adalah benar dan siap mengikuti seluruh tahapan PPDB Darussalam 2027/2028 selanjutnya.</span>
+                            </label>
 
+                            <button type="submit" id="submitBtn" class="btn-form-primary">Submit Pendaftaran</button>
+                        </div>
+                    </form>
 
-<label class="reveal-item">Masuk Di:</label>
-<div class="container checkbox-group">
-
-<label class="checkbox reveal-item">
-    <input type="checkbox" name="sdp" value="SDP">
-    SD PLUS
-</label>
-
-    <label class="checkbox reveal-item">
-    <input type="checkbox" name="tpq" value="TPQ">
-    TPQ
-</label>
-
-<label class="checkbox reveal-item">
-    <input type="checkbox" name="madin" value="Madin">
-    Madin
-</label>
-
-<label class="checkbox reveal-item">
-    <input type="checkbox" name="mts" value="MTs">
-    MTs
-</label>
-
-<label class="checkbox reveal-item">
-    <input type="checkbox" name="smk" value="SMK">
-    SMK
-</label>
-
-<label class="checkbox reveal-item">
-    <input type="checkbox" name="stais" value="STAIS">
-    STAIS
-</label>
-
-<label class="checkbox reveal-item">
-    <input type="checkbox" name="tq" value="TQ">
-    Tahfidzul Qur'an
-</label>
-</div>
-
-<label class="checkbox reveal-item">
-<input type="checkbox" name="persetujuan" required /> Saya menyatakan bahwa semua data yang diisikan adalah benar dan siap mengikuti seluruh tahapan PPDB Darussalam 2027/2028 selanjutnya.
-</label>
-
-
-<button type="submit" class="btn btn-primary btn-3d reveal-item" >Submit Pendaftaran</button>
-</form>
-<p id="status"></p>
-</div>
+                    <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+                </div>
+            </div>
         </section>
+
 
         <section class="bodyy reveal-item">
             <div class="wrapper">
@@ -269,27 +322,12 @@
             <ul class="carousel">
                 <li class="card ">
                     <blockquote class="card2">"Pesantren Darussalam ini membentuk karakter tawadhu’, keikhlasan, dan kesadaran transendental dalam diri saya. Pengalaman ini mengarahkan saya pada orientasi hidup yang lebih bermakna dan ilahiah."</blockquote>
-                    <p class="alumni-name">- Miftahur Rohmah, M. Ag, -</p>
+                    <p class="alumni-name">- Miftahur Rohmah, M. Ag. -</p>
                     <span>(Dosen STAI Sabili Darussalam)</span>
                 </li>
                 <li class="card ">
                     <blockquote class="card2">"Berkah itu memang nyata adanya, karena pengabdian di Darussalam bisa membawa saya ke Timur Tengah"</blockquote>
-                    <p class="alumni-name">Siti Nilna Muna,S.Ag, M.Ag, KUMI</p>
-                    <span>(Dosen IAI Suryani Thaher Jakarta, Dosen STAI Sabili Darussalam Demak, Dosen STAI Islamic Centre Demak)</span>
-                </li>
-                <li class="card ">
-                    <blockquote class="card2">"Kedisiplinan di pesantren membentuk karakter saya hingga sukses di dunia kerja saat ini. Terima kasih guru-guru."</blockquote>
-                    <p class="alumni-name">- Dzakki Robani, S. Pd. -</p>
-                    <span>(Dosen STAI Sabili Darussalam)</span>
-                </li>
-                <li class="card ">
-                    <blockquote class="card2">"Pesantren Darussalam ini membentuk karakter tawadhu’, keikhlasan, dan kesadaran transendental dalam diri saya. Pengalaman ini mengarahkan saya pada orientasi hidup yang lebih bermakna dan ilahiah."</blockquote>
-                    <p class="alumni-name">- Miftahur Rohmah, M. Ag, -</p>
-                    <span>(Dosen STAI Sabili Darussalam)</span>
-                </li>
-                <li class="card ">
-                    <blockquote class="card2">"Berkah itu memang nyata adanya, karena pengabdian di Darussalam bisa membawa saya ke Timur Tengah"</blockquote>
-                    <p class="alumni-name">Siti Nilna Muna,S.Ag, M.Ag, KUMI</p>
+                    <p class="alumni-name">- Siti Nilna Muna, S.Ag., M.Ag., KUMI -</p>
                     <span>(Dosen IAI Suryani Thaher Jakarta, Dosen STAI Sabili Darussalam Demak, Dosen STAI Islamic Centre Demak)</span>
                 </li>
                 <li class="card ">
@@ -306,49 +344,90 @@
             <div class="container">
                 <h2 class="heading-serif text-center reveal-item">Biaya Administrasi & Dokumen Penting</h2>
                 <div class="faq-content">
-                    <div class="accordion-group reveal-item">
-                        <div class="accordion-item">
-                            <button class="accordion-header" aria-expanded="false" aria-controls="faq-1" id="accordion-btn-1">
-                                Pondok
-                            </button>
-                            <div class="accordion-body" id="faq-1" role="region" aria-labelledby="accordion-btn-1">
-                                <p> 1. Pendaftaran Rp. 100.000</p>
-                                <p> 2. Almari Rp. 150.000</p>
-                                <p> 3. Seragam Rp. 175.000</p>
-                                <p> 4. Air Minum Rp. 125.000</p>
-                                <p> 5. Syahriah Pondok Rp. 50.000</p>
-                                <p> 6. Kost Makan Rp. 400.000</p>
-                                <p> 7. Peralatan Makan Rp. 25.000</p>
-                                <p> 8. Infaq Rp. 200.000</p>
-                                <p> 9. Laundry Rp. 100.000</p>
-                                <p> Jumlah Rp. 1.325.000</p>
+                    <div class="fee-calc reveal-item" id="feeCalculator">
+                        <div class="calc-header">
+                            <h3 class="heading-serif">Kalkulator Biaya Administrasi</h3>
+                            <p class="calc-subtitle">Pilih program untuk menghitung perkiraan biaya awal.</p>
+                        </div>
+
+                        <div class="calc-section calc-section-fixed">
+                            <span class="calc-section-label">Pondok <span class="calc-section-hint">· wajib</span></span>
+                            <span class="calc-section-price">Rp 1.325.000</span>
+                        </div>
+
+                        <div class="calc-section">
+                            <div class="calc-section-head">
+                                <span class="calc-section-label">Program Pesantren</span>
+                                <span class="calc-section-price" id="calcPesantrenPrice">Rp 275.000</span>
+                            </div>
+                            <div class="calc-options" role="radiogroup" aria-label="Program Pesantren">
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_pesantren" class="calc-radio sr-only" value="madin" checked>
+                                    <span>Madin</span>
+                                </label>
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_pesantren" class="calc-radio sr-only" value="tq">
+                                    <span>Tahfidz</span>
+                                </label>
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_pesantren" class="calc-radio sr-only" value="tpq">
+                                    <span>TPQ</span>
+                                </label>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <button class="accordion-header" aria-expanded="false" aria-controls="faq-2" id="accordion-btn-2">
-                                Madin
-                            </button>
-                            <div class="accordion-body" id="faq-2" role="region" aria-labelledby="accordion-btn-2">
-                                <p> 1. Pendaftaran Rp. 50.000</p>
-                                <p> 2. Seragam Rp. 200.000</p>
-                                <p> 3. Syahriyah Rp. 25.000</p>
-                                <p> Jumlah Rp. 275.000</p>
+
+                        <div class="calc-section">
+                            <div class="calc-section-head">
+                                <span class="calc-section-label">Sekolah Formal <span class="calc-section-hint">· opsional</span></span>
+                                <span class="calc-section-price" id="calcFormalPrice">Rp 1.100.000</span>
+                            </div>
+                            <div class="calc-options" role="radiogroup" aria-label="Sekolah Formal">
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_formal" class="calc-radio sr-only" value="">
+                                    <span>Tanpa</span>
+                                </label>
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_formal" class="calc-radio sr-only" value="sdp">
+                                    <span>SD Plus</span>
+                                </label>
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_formal" class="calc-radio sr-only" value="mts" checked>
+                                    <span>MTs</span>
+                                </label>
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_formal" class="calc-radio sr-only" value="smk">
+                                    <span>SMK</span>
+                                </label>
+                                <label class="calc-opt">
+                                    <input type="radio" name="calc_formal" class="calc-radio sr-only" value="stais">
+                                    <span>STAIS</span>
+                                </label>
                             </div>
                         </div>
-                        <div class="accordion-item">
-                            <button class="accordion-header" aria-expanded="false" aria-controls="faq-3" id="accordion-btn-3">
-                                Tahfidz
-                            </button>
-                            <div class="accordion-body" id="faq-3" role="region" aria-labelledby="accordion-btn-3">
-                                <p> 1. Pendaftaran Rp. 100.000</p>
-                                <p> 2. Seragam Rp. 190.000</p>
-                                <p> 3. Syahriyah Rp. 50.000</p>
-                                <p> Jumlah Rp. 340.000</p>
+
+                        <div class="calc-summary">
+                            <div class="calc-summary-top">
+                                <div class="calc-summary-info">
+                                    <span class="calc-summary-label">Total Biaya Awal</span>
+                                    <span class="calc-selected-text" id="calcSelectedText">Pondok, Madin, MTs</span>
+                                </div>
+                                <span class="calc-total" id="calcTotal">Rp 2.700.000</span>
                             </div>
+                            <div class="calc-summary-bottom">
+                                <div class="calc-syahriah">
+                                    <span class="calc-syahriah-label">Syahriah:</span>
+                                    <span class="calc-syahriah-value" id="calcSyahriah">Rp 575.000 / bulan (Madin)</span>
+                                </div>
+                                <div class="calc-actions">
+                                    <button type="button" class="calc-detail-btn" id="calcBreakdownBtn" aria-expanded="false" aria-controls="calcBreakdown">Lihat rincian</button>
+                                    <button type="button" class="link-btn calc-apply-btn" id="calcApplyBtn">Gunakan di Formulir &uarr;</button>
+                                </div>
+                            </div>
+                            <div class="calc-breakdown" id="calcBreakdown" hidden></div>
                         </div>
                     </div>
                     <div class="dokumen-penting reveal-item delay-200">
-                        <h7 class="h10"> Dokumen Penting </h7>
+                        <h3 class="h10"> Dokumen Penting </h3>
                         <ul>
                             <li><a href="https://drive.google.com/drive/folders/1RdNF0kWgfkC5pPetFY5v0hfGU72L6l5E?usp=sharing" download><span aria-hidden="true">↓</span> Unduh Brosur PPDB 2027/2028</a></li>
                             <li><a href="assets/UNDANG2 PP DARUSSALAM.pdf" download><span aria-hidden="true">↓</span> Peraturan Pondok Pesantren</a></li>
@@ -365,21 +444,20 @@
             <div class="footer-info">
                 <h3 class="heading-serif">Pondok Pesantren Darussalam</h3>
                 <p>Yayasan Darussalam Bermi Mijen</p>
-                <p>Hak Cipta &copy; 2025 PPDB Darussalam. All Rights Reserved.</p>
+                <p>Hak Cipta &copy; 2027 PPDB Darussalam. All Rights Reserved.</p>
             </div>
             <div class="footer-contact">
                 <h4 class="heading-serif">Hubungi Kami</h4>
                 <p>📍 Alamat: Jl. Suro Wijoyo Sampurno Rw/02, Rt/01 Desa Bermi Kecamatan Mijen Kabupaten Demak Jawa Tengah, 58493</p>
                 <p>📞 Telepon: +62 838 4286 7988</p>
-                <p>📧 Email: darussalambermi4.com</p>
+                <p>📧 Email: darussalambermi4@gmail.com</p>
             </div>
             <div class="footer-social-map">
                 <h4 class="heading-serif">Ikuti Kami</h4>
                 <div class="social-links hover2">
-                    <a href="https://instagram.com/darussalam_bermi?igshid=YmMyMTA2M2Y=" aria-label="Instagram" class="fa fa-instagram"></a>
-                    <a href="https://www.facebook.com/ponpes.darussalam.3110
-awa Tengah" aria-label="Facebook" class="fa fa-facebook"></a>
-                    <a href="https://www.youtube.com/@pp.darussalamofficial" aria-label="YouTube" class="fa fa-youtube"></a>
+                    <a href="https://instagram.com/darussalam_bermi?igshid=YmMyMTA2M2Y=" aria-label="Instagram" class="fa-brands fa-instagram"></a>
+                    <a href="https://www.facebook.com/ponpes.darussalam.3110" aria-label="Facebook" class="fa-brands fa-facebook-f"></a>
+                    <a href="https://www.youtube.com/@pp.darussalamofficial" aria-label="YouTube" class="fa-brands fa-youtube"></a>
                 </div>
                 <div class="map-placeholder">
                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15846.68281937848!2d110.7241664!3d-6.80984975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70c356c8413869%3A0x36934cdcb9d8413d!2sPondok%20Pesantren%20Darussalam!5e0!3m2!1sid!2sid!4v1765489973747!5m2!1sid!2sid" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi Pondok Pesantren Darussalam Bermi Mijen"></iframe>
@@ -387,15 +465,19 @@ awa Tengah" aria-label="Facebook" class="fa fa-facebook"></a>
             </div>
         </div>
     </footer>
-
-    <div id="submit-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <div class="modal-content">
-            <span class="close-btn">&times;</span>
-            <h3 id="modal-title" class="heading-serif">Konfirmasi Pendaftaran Berhasil!</h3>
-            <p>Terima kasih telah mendaftar di Pondok Pesantren Darussalam 2027/2028.</p>
-            <p>Selamat!, Anda telah bergabung di KELUARGA BESAR YAYASAN DARUSSALAM BERMI MIJEN!</p>
-            <p class="highlight-text">**DATA ANDA TELAH KAMI TERIMA, KAMI AKAN SEGERA MENGHUBUNGI ANDA MELALUI NOMOR KONTAK YANG TERTERA**</p>
-            <button class="btn btn-primary close-modal-btn">Tutup</button>
+<!-- Modal Konfirmasi Pendaftaran -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-card">
+            <button type="button" id="closeModalX" class="modal-x" aria-label="Tutup">&times;</button>
+            <h2 id="modalTitle" class="heading-serif">Pendaftaran Berhasil!</h2>
+            <p>Terima kasih telah mendaftar di Pondok Pesantren Darussalam Bermi Mijen 2027/2028.</p>
+            <div id="summary" class="summary"></div>
+            <div class="modal-actions">
+                <a id="waLink" href="https://wa.me/6283842867988" target="_blank" rel="noopener noreferrer" class="btn-form-primary">
+                    Konfirmasi ke Panitia WA
+                </a>
+                <button type="button" id="closeModalBtn" class="btn-form-secondary">Tutup</button>
+            </div>
         </div>
     </div>
 
